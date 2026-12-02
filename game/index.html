@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Haor Monsoon GP — a make.fun racing game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #06141f; height: 100%; }
+  body { display: flex; align-items: flex-start; justify-content: center; min-height: 100vh; font-family: system-ui, sans-serif; }
+  #wrap { width: min(1280px, 100vw, calc((100vh - 26px) * 1.6)); }
+  canvas { display: block; width: 100%; height: auto; background: #0b1c2c; cursor: pointer; }
+  #hint { color: #9fc3d8; text-align: center; font-size: 13px; padding: 8px 0 0; margin: 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <p id="hint">Haor Monsoon GP — Arrows / WASD drive, SPACE nitro, R respawn, P pause, M mute. Click the menus.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
